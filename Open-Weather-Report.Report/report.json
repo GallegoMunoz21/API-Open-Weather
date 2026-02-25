@@ -1,0 +1,118 @@
+{
+  "config": "{\"version\":\"5.59\",\"themeCollection\":{\"baseTheme\":{\"name\":\"CY24SU10\",\"version\":\"5.63\",\"type\":2}},\"activeSectionIndex\":0,\"defaultDrillFilterOtherVisuals\":true,\"settings\":{\"useNewFilterPaneExperience\":true,\"allowChangeFilterTypes\":true,\"useStylableVisualContainerHeader\":true,\"queryLimitOption\":6,\"useEnhancedTooltips\":true,\"exportDataMode\":1,\"useDefaultAggregateDisplayName\":true},\"objects\":{\"section\":[{\"properties\":{\"verticalAlignment\":{\"expr\":{\"Literal\":{\"Value\":\"'Top'\"}}}}}]}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY24SU10",
+            "path": "BaseThemes/CY24SU10.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    },
+    {
+      "resourcePackage": {
+        "items": [
+          {
+            "name": "GLOBAL_WEATHER6101692123390403.png",
+            "path": "GLOBAL_WEATHER6101692123390403.png",
+            "type": 100
+          }
+        ],
+        "name": "RegisteredResources",
+        "type": 1
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{\"objects\":{\"background\":[{\"properties\":{\"image\":{\"image\":{\"name\":{\"expr\":{\"Literal\":{\"Value\":\"'GLOBAL_WEATHER.png'\"}}},\"url\":{\"expr\":{\"ResourcePackageItem\":{\"PackageName\":\"RegisteredResources\",\"PackageType\":1,\"ItemName\":\"GLOBAL_WEATHER6101692123390403.png\"}}},\"scaling\":{\"expr\":{\"Literal\":{\"Value\":\"'Normal'\"}}}}},\"transparency\":{\"expr\":{\"Literal\":{\"Value\":\"0D\"}}}}}]}}",
+      "displayName": "Page 1",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "9f053b2f5915325fff5d",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"03c55b64749a24fd51a3\",\"layouts\":[{\"id\":0,\"position\":{\"x\":424.98687664041995,\"y\":55.43307086614173,\"z\":0,\"width\":280.5249343832021,\"height\":77.27034120734908,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"global_weather_data.ciudad\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"g\",\"Entity\":\"global_weather_data\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"g\"}},\"Property\":\"ciudad\"},\"Name\":\"global_weather_data.ciudad\",\"NativeReferenceName\":\"Ciudad\"}]},\"columnProperties\":{\"global_weather_data.ciudad\":{\"displayName\":\"Ciudad\"}},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"header\":[{\"properties\":{\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}}}}],\"general\":[{\"properties\":{\"outlineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}}}}],\"items\":[{\"properties\":{\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":2,\"Percent\":0.6}}}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 77.27,
+          "width": 280.52,
+          "x": 424.99,
+          "y": 55.43,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"07425c2782ed561b7b7a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":933.9632545931759,\"y\":154.54068241469815,\"z\":4,\"width\":346.03674540682414,\"height\":99.10761154855642,\"tabOrder\":4}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Min(global_weather_data.fecha_registro)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"g\",\"Entity\":\"global_weather_data\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"g\"}},\"Property\":\"fecha_registro\"}},\"Function\":3},\"Name\":\"Min(global_weather_data.fecha_registro)\",\"NativeReferenceName\":\"Earliest fecha_registro\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"g\"}},\"Property\":\"fecha_registro\"}},\"Function\":3}}}]},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"color\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"23D\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 99.11,
+          "width": 346.04,
+          "x": 933.96,
+          "y": 154.54,
+          "z": 4.00
+        },
+        {
+          "config": "{\"name\":\"45a2f259e40aaf43a026\",\"layouts\":[{\"id\":0,\"position\":{\"x\":293.96325459317586,\"y\":287.244094488189,\"z\":5,\"width\":411.5485564304462,\"height\":99.10761154855642,\"tabOrder\":5}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Min(global_weather_data.descripcion)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"g\",\"Entity\":\"global_weather_data\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"g\"}},\"Property\":\"descripcion\"}},\"Function\":3},\"Name\":\"Min(global_weather_data.descripcion)\",\"NativeReferenceName\":\"First descripcion\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 99.11,
+          "width": 411.55,
+          "x": 293.96,
+          "y": 287.24,
+          "z": 5.00
+        },
+        {
+          "config": "{\"name\":\"a26ef7e077e3ff145379\",\"layouts\":[{\"id\":0,\"position\":{\"x\":424.98687664041995,\"y\":154.54068241469815,\"z\":3,\"width\":346.03674540682414,\"height\":99.10761154855642,\"tabOrder\":3}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Min(global_weather_data.ciudad)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"g\",\"Entity\":\"global_weather_data\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"g\"}},\"Property\":\"ciudad\"}},\"Function\":3},\"Name\":\"Min(global_weather_data.ciudad)\",\"NativeReferenceName\":\"First ciudad\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 99.11,
+          "width": 346.04,
+          "x": 424.99,
+          "y": 154.54,
+          "z": 3.00
+        },
+        {
+          "config": "{\"name\":\"a2bfb844db7263e80fb4\",\"layouts\":[{\"id\":0,\"position\":{\"x\":122.6246719160105,\"y\":154.54068241469815,\"z\":2,\"width\":280.5249343832021,\"height\":99.10761154855642,\"tabOrder\":2}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Min(global_weather_data.region)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"g\",\"Entity\":\"global_weather_data\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"g\"}},\"Property\":\"region\"}},\"Function\":3},\"Name\":\"Min(global_weather_data.region)\",\"NativeReferenceName\":\"region\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 99.11,
+          "width": 280.52,
+          "x": 122.62,
+          "y": 154.54,
+          "z": 2.00
+        },
+        {
+          "config": "{\"name\":\"df808184042d1120ea09\",\"layouts\":[{\"id\":0,\"position\":{\"x\":144.46194225721786,\"y\":55.43307086614173,\"z\":1,\"width\":280.5249343832021,\"height\":70.55118110236221,\"tabOrder\":1}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"global_weather_data.region\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"g\",\"Entity\":\"global_weather_data\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"g\"}},\"Property\":\"region\"},\"Name\":\"global_weather_data.region\",\"NativeReferenceName\":\"Region\"}]},\"columnProperties\":{\"global_weather_data.region\":{\"displayName\":\"Region\"}},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"header\":[{\"properties\":{\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}}}}],\"general\":[{\"properties\":{\"outlineColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":0,\"Percent\":0}}}}}}}],\"items\":[{\"properties\":{\"fontColor\":{\"solid\":{\"color\":{\"expr\":{\"ThemeDataColor\":{\"ColorId\":2,\"Percent\":0.6}}}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 70.55,
+          "width": 280.52,
+          "x": 144.46,
+          "y": 55.43,
+          "z": 1.00
+        },
+        {
+          "config": "{\"name\":\"ece5d095a5b9e3e973c3\",\"layouts\":[{\"id\":0,\"position\":{\"x\":498.89763779527556,\"y\":520.7349081364829,\"z\":7,\"width\":206.61417322834646,\"height\":87.34908136482939,\"tabOrder\":7}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Sum(global_weather_data.humedad)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"g\",\"Entity\":\"global_weather_data\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"g\"}},\"Property\":\"humedad\"}},\"Function\":1},\"Name\":\"Sum(global_weather_data.humedad)\",\"NativeReferenceName\":\"Humedad\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"g\"}},\"Property\":\"humedad\"}},\"Function\":1}}}]},\"columnProperties\":{\"Sum(global_weather_data.humedad)\":{\"displayName\":\"Humedad\"}},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"32D\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 87.35,
+          "width": 206.61,
+          "x": 498.90,
+          "y": 520.73,
+          "z": 7.00
+        },
+        {
+          "config": "{\"name\":\"f275ff5dfd96618aa50a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":181.41732283464566,\"y\":520.7349081364829,\"z\":6,\"width\":206.61417322834646,\"height\":87.34908136482939,\"tabOrder\":6}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"Sum(global_weather_data.temperatura)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"g\",\"Entity\":\"global_weather_data\",\"Type\":0}],\"Select\":[{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"g\"}},\"Property\":\"temperatura\"}},\"Function\":1},\"Name\":\"Sum(global_weather_data.temperatura)\",\"NativeReferenceName\":\"Temperatura\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Aggregation\":{\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"g\"}},\"Property\":\"temperatura\"}},\"Function\":1}}}]},\"columnProperties\":{\"Sum(global_weather_data.temperatura)\":{\"displayName\":\"Temperatura\"}},\"drillFilterOtherVisuals\":true,\"hasDefaultSort\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"32D\"}}}}}]},\"vcObjects\":{\"background\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 87.35,
+          "width": 206.61,
+          "x": 181.42,
+          "y": 520.73,
+          "z": 6.00
+        }
+      ],
+      "width": 1280.00
+    }
+  ]
+}
