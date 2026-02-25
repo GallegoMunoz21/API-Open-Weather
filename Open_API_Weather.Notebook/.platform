@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "Open_API_Weather"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ff0c0376-9115-8a3f-4422-42ac4f75c362"
+  }
+}

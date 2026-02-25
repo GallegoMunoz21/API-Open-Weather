@@ -1,0 +1,69 @@
+table global_weather_data
+	lineageTag: 89c0fcf6-caef-4d55-9f89-c836a778b0b6
+	sourceLineageTag: [dbo].[global_weather_data]
+
+	column ciudad
+		dataType: string
+		lineageTag: 004d37cd-f61b-4710-8430-40ff41c091fb
+		sourceLineageTag: ciudad
+		summarizeBy: none
+		sourceColumn: ciudad
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: string
+		lineageTag: 514a09f3-8977-4901-880f-d4960c965376
+		sourceLineageTag: region
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column temperatura
+		dataType: double
+		lineageTag: 2254c64b-6f9d-44d2-ace8-e561f09071a8
+		sourceLineageTag: temperatura
+		summarizeBy: sum
+		sourceColumn: temperatura
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column humedad
+		dataType: int64
+		formatString: 0
+		lineageTag: ec5d3ee2-ccfb-47cd-a250-0a2c45b96deb
+		sourceLineageTag: humedad
+		summarizeBy: sum
+		sourceColumn: humedad
+
+		annotation SummarizationSetBy = Automatic
+
+	column descripcion
+		dataType: string
+		lineageTag: 6b0e0284-85ce-4285-a7cd-f99f2442761d
+		sourceLineageTag: descripcion
+		summarizeBy: none
+		sourceColumn: descripcion
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_registro
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 056dc312-56ee-4842-98cf-ec89d6d5f023
+		sourceLineageTag: fecha_registro
+		summarizeBy: none
+		sourceColumn: fecha_registro
+
+		annotation SummarizationSetBy = Automatic
+
+	partition global_weather_data = entity
+		mode: directLake
+		source
+			entityName: global_weather_data
+			schemaName: dbo
+			expressionSource: 'DirectLake - Lk_Bronce'
+
